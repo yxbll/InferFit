@@ -1,0 +1,18 @@
+{
+  "models": [
+    "small.gguf",
+    "medium.gguf",
+    "large.gguf"
+  ],
+  "cards": {
+    "A": "example"
+  },
+  "batches": {
+    "example": {
+      "host": "lab",
+      "card": "A",
+      "label": "demo",
+      "gpu": true
+    }
+  }
+}

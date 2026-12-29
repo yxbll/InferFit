@@ -1,0 +1,24 @@
+{
+  "ssh": {
+    "host": "server.example.invalid",
+    "user": "benchmark",
+    "port": 22,
+    "identities": []
+  },
+  "target": {
+    "hostname": "replace-me",
+    "cpu": "",
+    "gpu": "",
+    "work_dir": "InferFit",
+    "port": 8080,
+    "model": "",
+    "terminal": "",
+    "unit": "",
+    "config_name": "",
+    "allow_restart": false,
+    "reference_mts": null,
+    "physical_cores": null,
+    "logical_cpus": null,
+    "thread_order": []
+  }
+}

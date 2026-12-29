@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inferfit"
+version = "0.10.2"
+description = "Benchmark local and remote LLM inference, chart hardware activity, and inspect GGUF memory budgets."
+classifiers = ["Development Status :: 4 - Beta"]
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.optional-dependencies]
+studio = ["PySide6-Essentials>=6.10,<7","psutil>=7,<8","paramiko>=4,<6"]
+password = ["paramiko>=4,<6"]
+
+[project.urls]
+Repository = "https://github.com/yxbll/InferFit"
+Issues = "https://github.com/yxbll/InferFit/issues"
+
+[project.scripts]
+inferfit = "inferfit.__main__:main"
+
+[tool.setuptools]
+packages = ["inferfit","inferfit.studio"]
+
+[tool.setuptools.package-data]
+inferfit = ["memory_kernel.c"]
